@@ -1,8 +1,8 @@
 {
-  "observed_utc": "2026-10-23T10:51:31.218636+00:00",
+  "observed_utc": "2026-12-01T02:35:47.646259+00:00",
   "scope": "development tooling only; no domain runtime dependency",
   "python_version": "3.13.16",
-  "lock_sha256": "82612a7ff4784a7dcb17be9d90862993a9e6207792cb2c54581cfb643b21211d",
+  "lock_sha256": "6cdcabf99e9c9a7f617a7bc96cce44469f59b06d03e27d9a825b6eecbc72e921",
   "artifact_semantics": "Exact primary PyPI artifacts admitted by own full hash lock. Own installed metadata and RECORD are observed installation identities, not assertions that a cache-built wheel is a publisher artifact.",
   "packages": [
     {
@@ -637,9 +637,9 @@
     },
     {
       "name": "cyclonedx-bom",
-      "version": "7.5.0",
-      "metadata_sha256": "54ad9c010940e946c70392463c63449f7b608ca6ca91523d387989f5130875a5",
-      "record_sha256": "bfa96dc0fd4e2e67aa08bddbd0fc5eb7750b6dff454582f979ad2363a856c78e",
+      "version": "9.0.0",
+      "metadata_sha256": "65f20c754bd5a8269c85a0e87f5fd378baf1e5bd8b5459ada89deab8fcdaa83b",
+      "record_sha256": "6f69011c7cc01beadf924a9c39bbb9ab055489eb372f002645dd9c75ec493719",
       "declared_license_expression": null,
       "declared_license": "Apache-2.0",
       "license_classifiers": [
@@ -647,27 +647,27 @@
       ],
       "license_evidence": [
         {
-          "path": "cyclonedx_bom-7.5.0.dist-info/licenses/LICENSE",
+          "path": "cyclonedx_bom-9.0.0.dist-info/licenses/LICENSE",
           "sha256": "8d774b8e55770e19ccdbebe68a10c7505efaa6988257e87bfc58bf0c6675817b"
         },
         {
-          "path": "cyclonedx_bom-7.5.0.dist-info/licenses/NOTICE",
+          "path": "cyclonedx_bom-9.0.0.dist-info/licenses/NOTICE",
           "sha256": "22cfe3d5461b54aafdbcd4138f0f2d9dd16bbf70251901e22a0e5766f8c63599"
         }
       ],
       "installer": "uv",
-      "metadata_source": "https://pypi.org/pypi/cyclonedx-bom/7.5.0/json",
+      "metadata_source": "https://pypi.org/pypi/cyclonedx-bom/9.0.0/json",
       "allowed_artifacts": [
         {
-          "filename": "cyclonedx_bom-7.5.0-py3-none-any.whl",
-          "url": "https://files.pythonhosted.org/packages/39/f6/4da2674038e1558b93872dc6a3d10172be60db05c5ca9a5e5de73b3edd7e/cyclonedx_bom-7.5.0-py3-none-any.whl",
-          "sha256": "a3020e225107214a66cb9c79ae83e3a71640a06d4ff3a0e2f9cb0d238f7061fd",
+          "filename": "cyclonedx_bom-9.0.0-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/37/bb/d6867a1222f4db2b7c775b98caf8ac9344ec79be67c7594529f6a62bf9a2/cyclonedx_bom-9.0.0-py3-none-any.whl",
+          "sha256": "15ccb78616831688cab1d1ddd5e0ba2e7886cd83462f63d11d1b922f43a294c0",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "cyclonedx_bom-7.5.0.tar.gz",
-          "url": "https://files.pythonhosted.org/packages/02/87/65a331687130bcd70152b345e05b6ec6b81b8d5fb7709e8aab48babcdd32/cyclonedx_bom-7.5.0.tar.gz",
-          "sha256": "396cc8c9cb7533d25a21f930b45d2699a1839e3ba2be9ba88f8bd61c566b51dc",
+          "filename": "cyclonedx_bom-9.0.0.tar.gz",
+          "url": "https://files.pythonhosted.org/packages/13/91/f1a2a75a5dbbada2404de3117f0a0c544727382bc1352013ee1ba15ec015/cyclonedx_bom-9.0.0.tar.gz",
+          "sha256": "23394e24ff47bbf4c614e8a7d5ca5e18c64869a091f7e35f3baa2faea2390972",
           "kind": "sdist"
         }
       ],
@@ -1583,31 +1583,31 @@
     },
     {
       "name": "markdown",
-      "version": "3.11.2",
-      "metadata_sha256": "f19a0b0423c1fc32903a7916b3837d985bdda67764fe6b2818ede7ed0eee9749",
-      "record_sha256": "92dea859236ab84814f340d31ba5f7ae7859eae5f029206b8585cc4c941dc40a",
+      "version": "3.11.3",
+      "metadata_sha256": "906385e1715d9d55b69b1e0987c6a6a01249526f3961981cf431951ca3ed10a3",
+      "record_sha256": "323d262e1736cfebb21b90749f06855b8914dd747ffbe149c1fb3e92cc1539f8",
       "declared_license_expression": "BSD-3-Clause",
       "declared_license": null,
       "license_classifiers": [],
       "license_evidence": [
         {
-          "path": "markdown-3.11.2.dist-info/licenses/LICENSE.md",
+          "path": "markdown-3.11.3.dist-info/licenses/LICENSE.md",
           "sha256": "7ba4eb6d10b32b2d11dce13821340351cdbbb30ba8ccc67841db2ffd86e79aca"
         }
       ],
       "installer": "uv",
-      "metadata_source": "https://pypi.org/pypi/markdown/3.11.2/json",
+      "metadata_source": "https://pypi.org/pypi/markdown/3.11.3/json",
       "allowed_artifacts": [
         {
-          "filename": "markdown-3.11.2-py3-none-any.whl",
-          "url": "https://files.pythonhosted.org/packages/fe/66/bcab3b677b71ad286b4e607e3427499537c76e13ad2e22584ba7a7d9882c/markdown-3.11.2-py3-none-any.whl",
-          "sha256": "f80390747a2a0ff2ba54da074ce4f862f72a6685f608cd2637b646a6d83993f5",
+          "filename": "markdown-3.11.3-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/81/6f/1fa8970e960e5c832874399e6efa564870ade8206d57fef5d5e296b834f5/markdown-3.11.3-py3-none-any.whl",
+          "sha256": "e1a31a112232504d753e5c01bb8c2de90d3f0ba986b063e10770cf7695b09e73",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "markdown-3.11.2.tar.gz",
-          "url": "https://files.pythonhosted.org/packages/f4/32/0b4d0297064244f04af4331b65de16237cc3cce07474171ee14222a28981/markdown-3.11.2.tar.gz",
-          "sha256": "87bf5d90f2d2882e2c02fcda182c2800456b985bff38913867c49706481514b0",
+          "filename": "markdown-3.11.3.tar.gz",
+          "url": "https://files.pythonhosted.org/packages/ca/eb/dc0fd6eff604bfb870b7fb68b90985a32caaf3c76f67736bbf7f438acd59/markdown-3.11.3.tar.gz",
+          "sha256": "81eb91631dc97ad1efbc76019ef0f80fe90ca49ddf81546752d79989c3bfff3e",
           "kind": "sdist"
         }
       ],
@@ -2023,31 +2023,31 @@
     },
     {
       "name": "mkdocstrings-python",
-      "version": "2.0.10",
-      "metadata_sha256": "9963d21881f266879c68bf94be3052402348fd50ffbde7cb26b21f2b68a1ae09",
-      "record_sha256": "b3debea59ea5e603a33f879276a5af0e4b07f8e225902128d01db52aab299e17",
+      "version": "2.0.11",
+      "metadata_sha256": "6273ad12dc6203b7206489f559e198f9a6c3c6d45a0bfe5b7236a754204a3723",
+      "record_sha256": "8305662f27d4cfc56dc6fd4bcf623864acf04301cebf27f3b9da590270b48a93",
       "declared_license_expression": "ISC",
       "declared_license": null,
       "license_classifiers": [],
       "license_evidence": [
         {
-          "path": "mkdocstrings_python-2.0.10.dist-info/licenses/LICENSE",
+          "path": "mkdocstrings_python-2.0.11.dist-info/licenses/LICENSE",
           "sha256": "2466f8a5d3c433c4d38e386bfae3423bba1792256bc06e4fcf425a99c8cd17fb"
         }
       ],
       "installer": "uv",
-      "metadata_source": "https://pypi.org/pypi/mkdocstrings-python/2.0.10/json",
+      "metadata_source": "https://pypi.org/pypi/mkdocstrings-python/2.0.11/json",
       "allowed_artifacts": [
         {
-          "filename": "mkdocstrings_python-2.0.10-py3-none-any.whl",
-          "url": "https://files.pythonhosted.org/packages/be/1b/fc924a97a237adda47f15c1b0cc271639e6b181ab3f95500fbf060c79a69/mkdocstrings_python-2.0.10-py3-none-any.whl",
-          "sha256": "4a3aaeebb25ba5ae57a8f9e75432fe4571984889602f2b2f7d672faa760e9062",
+          "filename": "mkdocstrings_python-2.0.11-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/1f/e8/2516ba2594649a9ea25874831f700c76b73cd8c603989b6ffb8610abc651/mkdocstrings_python-2.0.11-py3-none-any.whl",
+          "sha256": "86ba14ea584a838e144b40d131b0780452e8abee57d90db6c84c9a9ac114c527",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "mkdocstrings_python-2.0.10.tar.gz",
-          "url": "https://files.pythonhosted.org/packages/fb/43/4783d5606de4f5e4bea10388c8741b0c40d03e7cb9527b94ad35966351f5/mkdocstrings_python-2.0.10.tar.gz",
-          "sha256": "5e34ae56b2f20a57807ee479d603ddc5ec7cc6d2252c4c177754627ef2d3b833",
+          "filename": "mkdocstrings_python-2.0.11.tar.gz",
+          "url": "https://files.pythonhosted.org/packages/ed/30/c06034d0f7e3f6f935604925e176d266fb04fcffe503cafb3aa95e1f09f3/mkdocstrings_python-2.0.11.tar.gz",
+          "sha256": "12d9b8bb1ccdb160a220a771a169300b788e8af5ad6456a0b8aeabbb103d42b2",
           "kind": "sdist"
         }
       ],
@@ -3945,31 +3945,31 @@
     },
     {
       "name": "types-pyyaml",
-      "version": "6.0.12.20260906",
-      "metadata_sha256": "88dbaba05733416a205eda9779181559f23ead8be650dfdbb887dd3bd0fbd428",
-      "record_sha256": "500be11336ea0cec949598393a7e1a5a3b90079e516e1731a626aa277cbb357b",
+      "version": "6.0.12.20261113",
+      "metadata_sha256": "6c16a479294bec4c5dd48c0027f0c80b15d4aa302d2b4acdd59073cc83bd4379",
+      "record_sha256": "4d18dd71936ddcfa6372847717d6bad822781a20884418d4cb530f920c66d6df",
       "declared_license_expression": "Apache-2.0",
       "declared_license": null,
       "license_classifiers": [],
       "license_evidence": [
         {
-          "path": "types_pyyaml-6.0.12.20260906.dist-info/licenses/LICENSE",
+          "path": "types_pyyaml-6.0.12.20261113.dist-info/licenses/LICENSE",
           "sha256": "295f8538c94ae5c3043301cf7cff1c852dab6a786a8ddee471e061b40d5ecabe"
         }
       ],
       "installer": "uv",
-      "metadata_source": "https://pypi.org/pypi/types-pyyaml/6.0.12.20260906/json",
+      "metadata_source": "https://pypi.org/pypi/types-pyyaml/6.0.12.20261113/json",
       "allowed_artifacts": [
         {
-          "filename": "types_pyyaml-6.0.12.20260906-py3-none-any.whl",
-          "url": "https://files.pythonhosted.org/packages/15/c0/fc0644b7ddcfb969e95845837143cb5173ddd6e06ee4ba5fc493cd9329b7/types_pyyaml-6.0.12.20260906-py3-none-any.whl",
-          "sha256": "bca893ff0d51df5c9053137d5d0e6ccd36e939a196356f1d5c16372422f5137b",
+          "filename": "types_pyyaml-6.0.12.20261113-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/fd/2e/36fc0941a40ef066dbc8abac41bbbefb41389f547c779aef832aea6b873d/types_pyyaml-6.0.12.20261113-py3-none-any.whl",
+          "sha256": "3600749e613748afdc4327f0b17c3296cf880cdbc7335f320007abd9dd815f67",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "types_pyyaml-6.0.12.20260906.tar.gz",
-          "url": "https://files.pythonhosted.org/packages/90/6e/abec85b9013db5b934b0280a6dd104904d84f7bcbaab2e2f3def87ac7463/types_pyyaml-6.0.12.20260906.tar.gz",
-          "sha256": "f59c1cc05010b833d2d72287bbaa72610106b28d42d89a907313117faba85212",
+          "filename": "types_pyyaml-6.0.12.20261113.tar.gz",
+          "url": "https://files.pythonhosted.org/packages/4d/8b/ba599d956693dbc98e170f32097128bdea0a17f9d42b0b490fa749c12b1a/types_pyyaml-6.0.12.20261113.tar.gz",
+          "sha256": "0828be2580fd94151182364f4d0158e4de62fdbeeb8d4296f7f7d2b6c22bb640",
           "kind": "sdist"
         }
       ],
@@ -4279,31 +4279,91 @@
     },
     {
       "name": "zizmor",
-      "version": "1.31.1",
-      "metadata_sha256": "d4f778c818b44122552d97606b01da7ebe5b44ff64df583b08478f41652325bc",
-      "record_sha256": "5cb7cdd2ca82780d5833a4001f7584d9f3b74b2ce95b14a0a539be2714dababf",
+      "version": "1.32.0",
+      "metadata_sha256": "91f3701ab85d55e802e0862734a3445dbe0c38bb6444c9250d7b14bccc510d24",
+      "record_sha256": "f500be479163cf7d83a4a495900c983beb585fe2066d21216aa0c0887164102d",
       "declared_license_expression": null,
       "declared_license": "MIT",
       "license_classifiers": [],
       "license_evidence": [
         {
-          "path": "zizmor-1.31.1.dist-info/licenses/LICENSE",
+          "path": "zizmor-1.32.0.dist-info/licenses/LICENSE",
           "sha256": "a6fd1bd18da7cec8284639d5b0d351b90934317be1b9f9ea94a077621c6f35af"
         }
       ],
       "installer": "uv",
-      "metadata_source": "https://pypi.org/pypi/zizmor/1.31.1/json",
+      "metadata_source": "https://pypi.org/pypi/zizmor/1.32.0/json",
       "allowed_artifacts": [
         {
-          "filename": "zizmor-1.31.1-py3-none-manylinux_2_28_x86_64.whl",
-          "url": "https://files.pythonhosted.org/packages/7c/f7/ee2c8eedc7bf07f443a41aa12f828c7846fd17bab184c22403afd0cbb137/zizmor-1.31.1-py3-none-manylinux_2_28_x86_64.whl",
-          "sha256": "58e878eb2dbd2c6183c105e1ac28c14f7dd1eca44a783f1fe2a69647d012c410",
+          "filename": "zizmor-1.32.0-py3-none-macosx_10_12_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/98/19/e5eeae31466ee7fe7919050bca7993ecade4878801cd2174d05b1c2da166/zizmor-1.32.0-py3-none-macosx_10_12_x86_64.whl",
+          "sha256": "aa4b4e216321dd5cf202cd79fc83296468f0eed79d850cd65ac8187a6bbc5496",
           "kind": "bdist_wheel"
         },
         {
-          "filename": "zizmor-1.31.1.tar.gz",
-          "url": "https://files.pythonhosted.org/packages/80/c2/196780fd38e0ea7a47d85d802c14e5ec683d0637bfe1b6def9f85f26d66b/zizmor-1.31.1.tar.gz",
-          "sha256": "eb9c8a3e2c1080810fdb68bc36717b2a9d61283bb98e3a48689f5a852fc48e9f",
+          "filename": "zizmor-1.32.0-py3-none-macosx_11_0_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/cd/68/a258299c0fdb3c266c2df0d422da6380df5602c6b0373af3fbe461231290/zizmor-1.32.0-py3-none-macosx_11_0_arm64.whl",
+          "sha256": "0a999c98015becd9f69919ce01febadfb1c2be9b8ec2ce9ef7eb13ff23ba8eba",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "zizmor-1.32.0-py3-none-manylinux_2_24_aarch64.whl",
+          "url": "https://files.pythonhosted.org/packages/be/18/8d66db6e98c89f5d647236e282062d8ccc73f7ba759f7ef8dd6204683518/zizmor-1.32.0-py3-none-manylinux_2_24_aarch64.whl",
+          "sha256": "0cdd38fca6eb34ceb567548548d706332e3535ea66894b9168c048e03207b68c",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "zizmor-1.32.0-py3-none-manylinux_2_28_armv7l.whl",
+          "url": "https://files.pythonhosted.org/packages/68/14/8f4750ef28bdb7234abd0c9be5ebc8c328cdcafa84dd8f7082db711bdd31/zizmor-1.32.0-py3-none-manylinux_2_28_armv7l.whl",
+          "sha256": "bddcdb0e37d1aa53c9f831c55627a5829d0d552cb0afb4b80fbe16a3a3140366",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "zizmor-1.32.0-py3-none-manylinux_2_28_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/6f/b2/45f4fcb6f428e774750709ecf5320ba6d96393c03b941d9f37a4586f6924/zizmor-1.32.0-py3-none-manylinux_2_28_x86_64.whl",
+          "sha256": "84a6acb975accc13408786a2bd274b572537ca19c933ebbc13e78f3988562071",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "zizmor-1.32.0-py3-none-musllinux_1_2_aarch64.whl",
+          "url": "https://files.pythonhosted.org/packages/ac/86/50f103c3a9f705297807c5dced4554b9fd675837f600eaa9582a97988e52/zizmor-1.32.0-py3-none-musllinux_1_2_aarch64.whl",
+          "sha256": "d34dcfa702875202b4163d90ebb9cc5222f3d1a7d4b72bf796d87b5a15b24194",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "zizmor-1.32.0-py3-none-musllinux_1_2_armv7l.whl",
+          "url": "https://files.pythonhosted.org/packages/71/9c/a465f96566aefb152c3411f6b30867913b6ae4e7a730242a801b6a1216ff/zizmor-1.32.0-py3-none-musllinux_1_2_armv7l.whl",
+          "sha256": "3f404b26791ed06a5ea9eaa0bfd5b973fc5228bac7db8b3c5ec7f0c7ad2ed16d",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "zizmor-1.32.0-py3-none-musllinux_1_2_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/00/ec/aafd81a32c317509de5a3482c3d8c3c165b4c073d0fdf1e0a54671e1ad63/zizmor-1.32.0-py3-none-musllinux_1_2_x86_64.whl",
+          "sha256": "dd818f99d833b86cd432d5412d620d936b5df074b33404fff8b67acff55d3259",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "zizmor-1.32.0-py3-none-win32.whl",
+          "url": "https://files.pythonhosted.org/packages/21/aa/535adba18c93ed5739ed1ea3e4742a42a29e26ae2071026eae01d586538c/zizmor-1.32.0-py3-none-win32.whl",
+          "sha256": "eaedf57859f026a0a7da2a6b574517b1fe01e256c6875b3319a06ee1cee026a7",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "zizmor-1.32.0-py3-none-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/0f/1f/1ed88cac316f248c7851860bd209ce2a2abf1a2481d887b8a78619dd4a39/zizmor-1.32.0-py3-none-win_amd64.whl",
+          "sha256": "9cd1dd7734042f40ca0faa2a31fb4e9033dede620d996af2f903744b8f04fca9",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "zizmor-1.32.0-py3-none-win_arm64.whl",
+          "url": "https://files.pythonhosted.org/packages/ff/74/4629954a4ccfcd3434509b5228f0357f934a16abc455cf1d2a1b4f7346cc/zizmor-1.32.0-py3-none-win_arm64.whl",
+          "sha256": "913fd3943bc1358aa6e23b33fe01cc98bf67af23985258b8fbf24eaa2f8728ea",
+          "kind": "bdist_wheel"
+        },
+        {
+          "filename": "zizmor-1.32.0.tar.gz",
+          "url": "https://files.pythonhosted.org/packages/84/c5/9c9d931f6d4d3e55c14467a579dfea567d1bc15e4bb4a2fc6e5fbf931ca2/zizmor-1.32.0.tar.gz",
+          "sha256": "f0b664d394576e08605fe8094e8e992056d74b808f30c0c9ca9ed227001dcf67",
           "kind": "sdist"
         }
       ],

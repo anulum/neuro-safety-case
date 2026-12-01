@@ -17,7 +17,7 @@ from assurance_validation.inputs import read_file, read_json
 from assurance_validation.report import Finding, Refusal, Report
 from assurance_validation.yaml_input import read_yaml
 
-POLICY_SHA256 = "5d642a6ff21c04902d5e80439acd2426b75c98b6f932772f5f1bcf9860e5f069"
+POLICY_SHA256 = "90767fb5e71abeba96ed4b42025bba5fa6891c264a94de7add49d21aa486a990"
 
 
 def _mapping(value: object) -> dict[str, object]:
