@@ -8,11 +8,26 @@ Contact: www.anulum.li | protoscience@anulum.li
 NEURO-SAFETY-CASE — repository governance and provenance
 -->
 
+<p align="center">
+  <img src="docs/assets/neuro-safety-case_header.png" width="1280" alt="Neuro Safety Case: Scoped assurance arguments and explicit evidence gaps for human assessment">
+</p>
+
 # NEURO-SAFETY-CASE
+
+[![Repository validation](https://github.com/anulum/neuro-safety-case/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/anulum/neuro-safety-case/actions/workflows/ci.yml)
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/anulum)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-anulum-ffdd00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/anulum)
+[![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
+[![REUSE status](https://api.reuse.software/badge/github.com/anulum/neuro-safety-case)](https://api.reuse.software/info/github.com/anulum/neuro-safety-case)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17706/badge)](https://www.bestpractices.dev/projects/17706)
 
 NEURO-SAFETY-CASE defines a boundary for composing scoped evidence, visible argument gaps and separate human review. The current implementation provides repository validation tooling. Argument composition, evidence binding, gap analysis, detached human review and offline export remain planned; no assurance assessment or approval runtime is installed.
 
-NEURO-SAFETY-CASE is part of the **SC Neuromorphic Computing Systems** group (SC-NEUROMORPHIC-COMPUTING-SYSTEMS). The [group and project map](https://github.com/anulum/sc-neurocore/blob/main/docs/ecosystem.md) shows the whole programme and where this repository sits in it.
+NEURO-SAFETY-CASE is part of the **SC Neuromorphic Computing Systems** group (SC-NEUROMORPHIC-COMPUTING-SYSTEMS). The [group and project map](docs/ecosystem.md), shared by every repository of the group, shows the whole programme and where this repository sits in it.
+
+<p align="center">
+  <a href="docs/ecosystem.md"><img src="docs/assets/sc_neurocore_group_map.svg" width="960" alt="Group map of the SC Neuromorphic Computing Systems programme: every repository and where it sits"></a>
+</p>
 
 The local metadata explicitly records `local_scaffold`, `architecture_only`, empty capabilities, claims and qualified schemas. The planned identifier `neuro_safety_case.pack.v1` is a declaration, not a registered or accepted evidence format.
 
@@ -39,9 +54,30 @@ Assurance arguments and their tools are established; the [NIST tool inventory](h
 
 AGPL-3.0-or-later applies; see [LICENSE](LICENSE) and [NOTICE](NOTICE.md). Commercial licensing is available through [ANULUM](https://www.anulum.li), protoscience@anulum.li. No hosted repository, deployment, release, badge, DOI or certification is asserted by this local source tree.
 
-![ANULUM](docs/assets/anulum_logo_company.jpg)
+<!-- standards:start -->
+<!-- tier0v2:hand-written pending-regeneration -->
+## Standards
 
-![Fortis Studio](docs/assets/fortis_studio_logo.jpg)
+**Implements:** REUSE · CycloneDX 1.6 · CFF 1.2.0 · OpenSSF Best Practices (passing)
+
+**Practices:** typed (mypy strict) · tested with 100 % statement and branch coverage · CodeQL · Bandit · Gitleaks · dependency-audited · hash-locked dependencies · independently reviewed. Details in [PRACTICES.md](PRACTICES.md); full statement with evidence in [COMPLIANCE.md](COMPLIANCE.md).
+<!-- standards:end -->
+
+<p align="center">
+  <a href="https://www.anulum.li">
+    <img src="docs/assets/protoscience_logo.png" height="44" alt="PROTOSCIENCE">
+  </a>
+  <br><br>
+  <a href="https://www.anulum.li">
+    <img src="docs/assets/brand/anulum_aaa_transparent.png" height="70" alt="ANULUM">
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.anulum.li">
+    <img src="docs/assets/fortis_studio_logo.jpg" height="70" alt="Fortis Studio">
+  </a>
+  <br>
+  <em>Developed by <a href="https://www.anulum.li">ANULUM</a> / Fortis Studio under PROTOSCIENCE</em>
+</p>
 
 The reservation below was issued on 2026-10-19 and added to this repository on 2026-10-23.
 
