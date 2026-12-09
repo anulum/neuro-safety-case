@@ -20,6 +20,7 @@ NEURO-SAFETY-CASE — repository governance and provenance
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/neuro-safety-case)](https://api.reuse.software/info/github.com/anulum/neuro-safety-case)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17706/badge)](https://www.bestpractices.dev/projects/17706)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24992128.svg)](https://doi.org/10.5281/zenodo.24992128)
 
 NEURO-SAFETY-CASE defines a boundary for composing scoped evidence, visible argument gaps and separate human review. The current implementation provides repository validation tooling. Argument composition, evidence binding, gap analysis, detached human review and offline export remain planned; no assurance assessment or approval runtime is installed.
 
@@ -52,7 +53,7 @@ Assurance arguments and their tools are established; the [NIST tool inventory](h
 
 ## Licence and contact
 
-AGPL-3.0-or-later applies; see [LICENSE](LICENSE) and [NOTICE](NOTICE.md). Commercial licensing is available through [ANULUM](https://www.anulum.li), protoscience@anulum.li. No hosted repository, deployment, release, badge, DOI or certification is asserted by this local source tree.
+AGPL-3.0-or-later applies; see [LICENSE](LICENSE) and [NOTICE](NOTICE.md). Commercial licensing is available through [ANULUM](https://www.anulum.li), protoscience@anulum.li. No hosted repository, deployment or certification is asserted by this local source tree.
 
 <!-- standards:start -->
 <!-- tier0v2:hand-written pending-regeneration -->
