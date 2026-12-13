@@ -1,5 +1,5 @@
 {
-  "observed_utc": "2026-12-09T09:08:43.036254+00:00",
+  "observed_utc": "2026-12-13T16:41:37.646094+00:00",
   "actions": [
     {
       "repository": "actions/checkout",
@@ -27,11 +27,11 @@
     },
     {
       "repository": "github/codeql-action",
-      "version": "v4.39.5",
-      "commit": "915412ff23e8b7659517e607487dbeae018f2934",
+      "version": "v4.39.6",
+      "commit": "819595899d1cfe1cc8699600736abce75d59edb3",
       "license": "MIT",
       "license_blob_sha": "b50625eb63949013cae604b1cadd42cfa1eaf825",
-      "source": "https://github.com/github/codeql-action/tree/915412ff23e8b7659517e607487dbeae018f2934"
+      "source": "https://github.com/github/codeql-action/tree/819595899d1cfe1cc8699600736abce75d59edb3"
     },
     {
       "repository": "actions/upload-pages-artifact",
@@ -52,9 +52,9 @@
   ],
   "bootstrap_artifact": {
     "name": "uv-x86_64-unknown-linux-gnu.tar.gz",
-    "version": "0.13.4",
-    "source": "https://github.com/astral-sh/uv/releases/download/0.13.4/uv-x86_64-unknown-linux-gnu.tar.gz",
-    "digest": "sha256:2b428396f12572d4429cf210ca234dd599a33b3af0958a4d5ed569d63e3f344f"
+    "version": "0.13.13",
+    "source": "https://github.com/astral-sh/uv/releases/download/0.13.13/uv-x86_64-unknown-linux-gnu.tar.gz",
+    "digest": "sha256:f5721ccf97321af0b405ca7d615a830a332848e3dfb293bcd93e95c829ab37a9"
   },
   "codeql_bundle": {
     "version": "2.27.2",
