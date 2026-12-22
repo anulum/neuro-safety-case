@@ -17,7 +17,7 @@ from assurance_validation.inputs import read_file, read_json
 from assurance_validation.report import Finding, Refusal, Report
 from assurance_validation.yaml_input import read_yaml
 
-POLICY_SHA256 = "39b61035276d645b5615dfe39d698ceca285739df4e809f1c85010e2d75ada77"
+POLICY_SHA256 = "10344792557da6da15c2c98f5e7c6ef4cae8c126030ef5a7a5b7a8c0fd092c00"
 UPLOAD_PAGES = "actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf"
 DEPLOY_PAGES = "actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346"
 #: The one job that publishes, exactly as reviewed: after the required gate, for a push to main only.

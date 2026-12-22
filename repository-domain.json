@@ -18,8 +18,8 @@
   },
   "tooling_python": {
     "design_baseline": "3.13",
-    "actual_version": "3.13.16",
-    "supported_range": ">=3.13.16,<3.14",
+    "actual_version": "3.13.18",
+    "supported_range": ">=3.13.18,<3.14",
     "development_lock_sha256": "f9d5eec060d6eea9e638a219240525abbba32116c452b062b0399dcca04df85b"
   },
   "domain_runtime_dependencies": []
