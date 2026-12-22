@@ -17,8 +17,8 @@ from assurance_validation.inputs import read_file, read_json
 from assurance_validation.report import Finding, Refusal, Report
 from assurance_validation.yaml_input import read_yaml
 
-POLICY_SHA256 = "da18974ca173da1dd363e09f87ab16a9754dd2c81ad9050e2170a5d85416c223"
-UPLOAD_PAGES = "actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9"
+POLICY_SHA256 = "c2a5f74f602a955365692a9cada69ce5505078375ea5a821e3b0ca91709b1dae"
+UPLOAD_PAGES = "actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf"
 DEPLOY_PAGES = "actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346"
 #: The one job that publishes, exactly as reviewed: after the required gate, for a push to main only.
 PAGES_JOB: dict[str, object] = {
